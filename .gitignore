@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw NASA dataset (large; keep out of version control)
+data/raw/*
+!data/raw/NASA_CMAPSS/
+data/raw/NASA_CMAPSS/*
+!data/raw/NASA_CMAPSS/.gitkeep
+
+# Generated data, models and reports
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+reports/results/*
+!reports/results/.gitkeep
